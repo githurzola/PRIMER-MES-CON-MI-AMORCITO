@@ -100,7 +100,7 @@ $$('.pregunta').forEach(q=>{
     ultimo=performance.now();n++;
     const g=[1,1.35,1.7,2.1,2.6,3.2][Math.min(n,5)];
     si.style.setProperty('--x','0px');si.style.setProperty('--g',g);
-    dice.textContent='RESPUESTA INCORRECTA';
+    dice.textContent=q.dataset.mal||'RESPUESTA INCORRECTA';
     q.classList.remove('niega');void q.offsetWidth;q.classList.add('niega');
     if(n>=5){no.style.opacity=0;no.style.pointerEvents='none';no.tabIndex=-1;return}
     // arriba o abajo del SÍ, nunca encima
@@ -150,13 +150,12 @@ const baul=$('#baul'),corto=$('#baul video'),marcoCorto=$('.r2');
 $('.cofre').onclick=()=>{
   if(baul.classList.contains('abierto'))return;
   baul.classList.add('abierto');
-  $('.pista',baul).textContent='Toca el video para verlo';
+  $('.pista',baul).textContent='';
+  corto.play().catch(()=>{});
   estallar(W/2,H*.62,50,'todo');
   setTimeout(()=>baul.classList.add('listo'),2200);
 };
-$('.play').onclick=()=>{corto.paused?corto.play().catch(()=>{}):corto.pause()};
-corto.onplay=()=>marcoCorto.classList.add('sonando');
-corto.onpause=()=>marcoCorto.classList.remove('sonando');
+marcoCorto.onclick=()=>{corto.paused?corto.play().catch(()=>{}):corto.pause()};
 
 /* ---------- cine ---------- */
 const cine=$('#cine'),largo=$('#cine video');
