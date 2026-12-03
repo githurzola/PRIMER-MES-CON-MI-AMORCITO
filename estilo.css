@@ -107,7 +107,7 @@ button.sobre{margin-top:110px;animation:flota 3.4s ease-in-out infinite}
 #mes h2{font-size:43px}
 .pareja{position:relative;flex:0 1 480px;min-height:0;width:100%}
 .pareja img{position:absolute;width:59%;height:66%;object-fit:cover;border:5px solid var(--oro);border-radius:999px}
-.f-ella{left:0;top:0;object-position:72% 30%}
+.f-ella{left:0;top:0;object-position:50% 28%}
 .f-el{right:0;bottom:0;object-position:50% 40%}
 .activa .f-ella{animation:deizq 1.2s .5s var(--sale) both}
 .activa .f-el{animation:deder 1.2s .8s var(--sale) both}
