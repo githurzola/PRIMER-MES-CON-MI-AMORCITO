@@ -17,7 +17,11 @@ img,video{display:block;-webkit-user-select:none;user-select:none}
 @keyframes abrir{from{clip-path:circle(0 at 50% 88%)}to{clip-path:circle(125% at 50% 88%)}}
 .clara{color:var(--tinta)}
 h1,h2{font-family:"Yeseva One",Georgia,serif;font-weight:400;line-height:1.12;text-wrap:balance;color:var(--oro2)}
-h1{font-size:33px}
+h1{font-size:29px}
+.sello{flex:none;padding:7px 16px 6px;border:3px double var(--oro);border-radius:8px;color:var(--oro);font:700 17px/1 Alegreya,serif;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;transform:rotate(-4deg)}
+.activa>.sello{animation:sello .7s .15s cubic-bezier(.3,1.6,.5,1) both}
+@keyframes sello{from{opacity:0;transform:rotate(-4deg) scale(2.4)}}
+#entrada{gap:18px}
 h2{font-size:37px}
 .grande{font-size:50px;margin:auto 0}
 .clara h2{color:var(--borgona)}
@@ -161,7 +165,7 @@ button.sobre{margin-top:110px;animation:flota 3.4s ease-in-out infinite}
 
 /* Safari con sus barras abiertas u otros celulares más bajos */
 @media (max-height:740px){
-  h1{font-size:28px}
+  h1{font-size:25px}
   h2,#mes h2{font-size:32px}
   .grande{font-size:44px}
   .escena{gap:16px}
@@ -172,5 +176,5 @@ button.sobre{margin-top:110px;animation:flota 3.4s ease-in-out infinite}
   .portero{width:100px;height:100px}
   button.sobre{margin-top:80px}
 }
-@media (max-width:389px){.nota{font-size:19px}.papel{font-size:22px}h1{font-size:27px}}
+@media (max-width:389px){.nota{font-size:19px}.papel{font-size:22px}h1{font-size:25px}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01s!important;animation-delay:0s!important;animation-iteration-count:1!important;transition-duration:.2s!important}}
